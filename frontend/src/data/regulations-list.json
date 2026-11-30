@@ -1,0 +1,42 @@
+﻿[
+  {
+    "id": "fz",
+    "title": "Федеральные законы",
+    "img": "/img/laws/federals.png",
+    "laws": [
+      { "id": "fz-323", "title": "Федеральный закон №323", "path": "/laws/FZ-323.pdf" }
+    ]
+  },
+  {
+    "id": "gov",
+    "title": "Постановления правительства",
+    "img": "/img/laws/gov.png",
+    "laws": [
+      { "id": "decree-2188", "title": "Постановления правительства №2188", "path": "/laws/Postanovlenie_RF.pdf" }
+    ]
+  },
+  {
+    "id": "orders",
+    "title": "Приказы министерств",
+    "img": "/img/laws/orders.png",
+    "laws": [
+      { "id": "order-N202n", "title": "Приказ N202н", "path": "/laws/Health-Minestry-Order.pdf" }
+    ]
+  },
+  {
+    "id": "sanpin",
+    "title": "СанПиНы",
+    "img": "/img/laws/sanpin.png",
+    "laws": [
+      { "id": "sanpin-2.1.3.2630-10", "title": "СанПиН №2.1.3.2630-10", "path": "/laws/SanPiN-2.1.3.2630-10.pdf" }
+    ]
+  },
+  {
+    "id": "guidelines",
+    "title": "Клинические рекомендации",
+    "img": "/img/laws/guidelines.png",
+    "laws": [
+      { "id": "stroke", "title": "Ишемический инсульт и транзиторная ишемическая атака", "path": "/laws/Guidelines-stroke.pdf" }
+    ]
+  }
+]
