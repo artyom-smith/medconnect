@@ -52,6 +52,18 @@ export default function Auth({ onLoginSuccess }) {
     }
   }
 
+  const handleGuestLogin = () => {
+    localStorage.setItem("access_token", "guest_mock_token_12345");
+
+    onLoginSuccess({
+      id: "guest",
+      email: "guest@medconnect.local",
+      name: "Гость",
+      isGuest: true
+    });
+  };
+
+
   return (
     <>
       <h1 className="text-3xl font-montserrat font-bold">
