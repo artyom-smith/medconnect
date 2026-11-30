@@ -4,15 +4,20 @@ import { Routes, Route, useNavigate } from "react-router-dom";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import MainLayout from "./MainLayout.jsx";
 
+import Welcome from "./pages/Welcome.jsx";
 import Auth from "./pages/Auth.jsx";
 import Home from "./pages/Home.jsx";
-import Welcome from "./pages/Welcome.jsx";
+
 import Modules from "./pages/Modules.jsx";
 import AlgorithmsList from "./pages/AlgorithmsList.jsx";
 import Algorithm from "./pages/Algorithm.jsx";
+
 import SelfControl from "./pages/SelfControl.jsx";
 import TestsList from "./pages/TestsList.jsx";
 import Test from "./pages/Test.jsx";
+
+import Regulations from "./pages/Regulations.jsx";
+import LawsList from "./pages/LawsList.jsx";
 
 
 export default function MyApp() {
@@ -60,6 +65,8 @@ export default function MyApp() {
           <Route path="/self-control" element={<SelfControl />} />
           <Route path="/self-control/:mdkId" element={<TestsList />} />
           <Route path="/self-control/:mdkId/:testId" element={<Test />} />
+          <Route path="/regulations" element={<Regulations />} />
+          <Route path="/regulations/:regId" element={<LawsList />} />
         </Route>
       </Route>
     </Routes>
