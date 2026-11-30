@@ -45,13 +45,13 @@ export default function LawsList() {
               className="flex justify-center w-[90%]"
             >
               <a
-                href={item.path}
+                href={`${import.meta.env.BASE_URL}${item.path}`}
                 download
                 className="flex gap-2 items-center justify-start w-full rounded-[25px] p-[8px] bg-[#C9E8FD] transition-all cursor-pointer duration-300 hover:-translate-y-1 active:translate-y-0"
               >
                 <div className="flex justify-center items-center w-[50px] h-[50px] md:w-[60px] md:h-[60px] rounded-[50%] bg-white p-[5px]">
                   <img
-                    src={currentRegulation.img}
+                    src={`${import.meta.env.BASE_URL}${currentRegulation.img}`}
                     alt=""
                     className="w-[90%]"
                   />
