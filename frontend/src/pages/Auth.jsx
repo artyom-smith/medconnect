@@ -54,7 +54,7 @@ export default function Auth({ onLoginSuccess }) {
 
   return (
     <>
-      <h1 className="pb-[15%] lg:pb-0 text-3xl font-montserrat font-bold">
+      <h1 className="text-3xl font-montserrat font-bold">
         Вход
       </h1>
 
@@ -90,12 +90,21 @@ export default function Auth({ onLoginSuccess }) {
 
         <button
           type="submit"
-          className="self-center w-[80%] md:w-[35%] mt-6 shadow-[1.5px_5px_30px_rgba(0,58,107,0.25)] rounded-[32px] bg-[#72C5F7] py-[8px] text-xl font-roboto font-medium text-[#F4FFFD] transition-all duration-300 hover:-translate-y-1 active:translate-y-0">
+          className="self-center w-[80%] md:w-[35%] mt-2 shadow-[1.5px_5px_30px_rgba(0,58,107,0.25)] rounded-[32px] bg-[#72C5F7] py-[8px] text-xl font-roboto font-medium text-[#F4FFFD] transition-all duration-300 hover:-translate-y-1 active:translate-y-0"
+        >
           Войти
         </button>
         <button
           type="button"
-          className="self-center w-[80%] md:w-[35%] text-base font-roboto font-medium text-[#0D1C2E] transition-all duration-300 hover:-translate-y-1 active:translate-y-0">
+          onClick={handleGuestLogin}
+          className="self-center w-[80%] md:w-[35%] rounded-[32px] border-[1.5px] border-[#72C5F7] bg-[#F4FFFD] hover:bg-[#E6F6FE] py-[8px] text-lg font-roboto font-medium text-[#0D4764] transition-all duration-300 hover:-translate-y-1 active:translate-y-0"
+        >
+          Войти как гость
+        </button>
+        <button
+          type="button"
+          className="self-center w-[80%] md:w-[35%] text-base font-roboto font-medium text-[#0D1C2E] transition-all duration-300 hover:-translate-y-1 active:translate-y-0"
+        >
           Регистрация
         </button>
       </form>
