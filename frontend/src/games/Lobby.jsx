@@ -8,7 +8,7 @@ export default function Lobby() {
   const [activeGame, setActiveGame] = useState(null);
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col justify-between overflow-hidden bg-[radial-gradient(ellipse_at_bottom,#1b2735_0%,#090a0f_100%)] text-white select-none">
+    <div className="fixed inset-0 z-50 flex flex-col justify-between h-screen overflow-hidden bg-[radial-gradient(ellipse_at_bottom,#1b2735_0%,#090a0f_100%)] text-white select-none">
       {/* Слой мелких звёзд */}
       <div
         className="pointer-events-none absolute inset-0 animate-pulse opacity-75"
