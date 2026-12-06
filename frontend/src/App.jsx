@@ -7,6 +7,7 @@ import MainLayout from "./MainLayout.jsx";
 import Welcome from "./pages/Welcome.jsx";
 import Auth from "./pages/Auth.jsx";
 import Home from "./pages/Home.jsx";
+import Stats from "./pages/Stats.jsx";
 
 import Modules from "./pages/Modules.jsx";
 import AlgorithmsList from "./pages/AlgorithmsList.jsx";
@@ -59,6 +60,7 @@ export default function MyApp() {
       <Route element={<ProtectedRoute isAuth={isAuth}/>}>
         <Route element={<MainLayout />}>
           <Route path="/home" element={<Home />} />
+          <Route path="/stats" element={<Stats />} />
           <Route path="/modules" element={<Modules />} />
           <Route path="/modules/:mdkId" element={<AlgorithmsList />} />
           <Route path="/modules/:mdkId/:algoId" element={<Algorithm />} />
