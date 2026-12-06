@@ -3,7 +3,7 @@
 const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
 
 const GRID_SIZE_x = isMobile ? 18 : 40;
-const GRID_SIZE_y = isMobile ? 22 : 20;
+const GRID_SIZE_y = isMobile ? 17 : 20;
 const cellSize = isMobile
   ? Math.floor((window.innerWidth * 0.92) / GRID_SIZE_x)
   : 20;
