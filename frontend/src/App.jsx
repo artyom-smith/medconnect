@@ -8,6 +8,7 @@ import Welcome from "./pages/Welcome.jsx";
 import Auth from "./pages/Auth.jsx";
 import Home from "./pages/Home.jsx";
 import Stats from "./pages/Stats.jsx";
+import Lobby from "./games/Lobby.jsx";
 
 import Modules from "./pages/Modules.jsx";
 import AlgorithmsList from "./pages/AlgorithmsList.jsx";
@@ -19,6 +20,7 @@ import Test from "./pages/Test.jsx";
 
 import Regulations from "./pages/Regulations.jsx";
 import LawsList from "./pages/LawsList.jsx";
+
 
 
 export default function MyApp() {
@@ -61,6 +63,7 @@ export default function MyApp() {
         <Route element={<MainLayout />}>
           <Route path="/home" element={<Home />} />
           <Route path="/stats" element={<Stats />} />
+          <Route path="/arcade" element={<Lobby />} />
           <Route path="/modules" element={<Modules />} />
           <Route path="/modules/:mdkId" element={<AlgorithmsList />} />
           <Route path="/modules/:mdkId/:algoId" element={<Algorithm />} />

@@ -1,4 +1,5 @@
-﻿import { useNavigate, useLocation } from 'react-router-dom';
+﻿import React, { useState, useRef } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
 
 import stats from '../assets/img/stats.png'
 import contacts from '../assets/img/mail.png'
@@ -10,6 +11,9 @@ export default function Footer() {
   const navigate = useNavigate();
   const location = useLocation();
 
+  const resetTimerRef = useRef(null);
+  const [clicks, setClicks] = useState(0);
+
   const navItems = [
     { id: 'stats', path: '/stats', icon: stats, label: 'Статистика' },
     { id: 'contacts', path: '/chat', icon: contacts, label: 'Контакты' },
@@ -17,6 +21,24 @@ export default function Footer() {
     { id: 'settings', path: '/settings', icon: settings, label: 'Настройки' },
     { id: 'profile', path: '/profile', icon: profile, label: 'Профиль' },
   ];
+
+  const handleHomeClick = () => {
+    navigate("/home");
+    const nextClicks = clicks + 1;
+
+    if (nextClicks >= 5) {
+      setClicks(0);
+      clearTimeout(resetTimerRef.current);
+      navigate('/arcade');
+      return;
+    }
+
+    setClicks(nextClicks);
+    clearTimeout(resetTimerRef.current);
+    resetTimerRef.current = setTimeout(() => {
+      setClicks(0);
+    }, 1500);
+  };
 
 
   return (
@@ -30,7 +52,6 @@ export default function Footer() {
           {navItems.map((item) => {
             const isHome = item.id === 'home';
             let buttonBg = 'bg-[#72C5F7]';
-
             if (location.pathname === item.path) {
               buttonBg = 'bg-[#4FAEE6]';
             }
@@ -42,8 +63,13 @@ export default function Footer() {
               >
                 <button
                   type="button"
-                  onClick={() => navigate(item.path)}
+                  onClick={() => (isHome ? handleHomeClick() : navigate(item.path))}
                   className={`flex justify-center items-center h-[34px] aspect-square rounded-[50%] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 ${buttonBg}`}
+                  style={
+                    isHome && clicks > 0
+                      ? { transform: `translateY(${clicks * 6}px)` }
+                      : undefined
+                  }
                 >
                   <img
                     src={item.icon}
