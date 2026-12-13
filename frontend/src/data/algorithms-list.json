@@ -13,7 +13,13 @@
     "title": "МДК 04.01.",
     "subtitle": "Общий уход за пациентами",
     "algorithms": [
-      { "id": "algo-weight", "title": "Измерение массы тела пациента" }
+      { "id": "algo-weight", "title": "Измерение массы тела пациента" },
+      { "id": "algo-oteki", "title": "Определение отёков" },
+      { "id": "algo-rost", "title": "Измерение роста пациента" },
+      { "id": "algo-sutochyi_diurez", "title": "Определение суточного диуреза" },
+      { "id": "algo-vodnyi_balans", "title": "Определение водного баланса" },
+      { "id": "algo-okruzhnost_grudi", "title": "Измерение окружности грудной клетки" },
+      { "id": "algo-imt", "title": "Расчёт индекса массы тела (ИМТ)" }
     ]
   }
 ]

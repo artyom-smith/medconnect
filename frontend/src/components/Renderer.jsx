@@ -159,7 +159,7 @@ export default function Renderer({ block }) {
     case 'img':
       return (
         <img
-          src={`${import.meta.env.BASE_URL}${block.src}`}
+          src={block.src}
           alt={block.alt}
           className="w-[90%] md:w-[70%] lg:w-[50%]"
         />
@@ -168,5 +168,44 @@ export default function Renderer({ block }) {
     case 'ul':
     case 'ol':
       return <RenderList listData={block} />
+
+    case 'table':
+      return (
+        <div className="mt-[10px] w-full shrink-0 overflow-x-auto rounded-[10px] border border-[#7EC8E3] bg-white shadow-[0_2px_6px_rgba(26,74,107,0.3)]">
+          <table className="w-full min-w-full border-collapse font-roboto text-xs md:text-sm leading-tight md:leading-snug text-[#0D4764]">
+            {block.headers && block.headers.length > 0 && (
+              <thead>
+                <tr className="bg-[#E8F4FB] border-b border-[#7EC8E3]">
+                  {block.headers.map((header, idx) => (
+                    <th
+                      key={idx}
+                      className="p-2 md:p-3 text-left font-bold border-r last:border-r-0 border-[#7EC8E3]/50"
+                    >
+                      {miniMarkdown(header)}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+            )}
+            <tbody>
+              {block.rows.map((row, rowIndex) => (
+                <tr
+                  key={rowIndex}
+                  className="bg-white even:bg-[#F5FAFD] border-b last:border-b-0 border-[#DCE8F0]"
+                >
+                  {row.map((cell, cellIndex) => (
+                    <td
+                      key={cellIndex}
+                      className="p-2 md:p-3 text-left align-top border-r last:border-r-0 border-[#DCE8F0]"
+                    >
+                      {miniMarkdown(cell)}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
   }
 }
