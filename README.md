@@ -66,9 +66,11 @@ uvicorn main:app --reload
 
 ## 🗺️ Future Roadmap
 
-* 🌐 **Full Staging Integration:** Migrate the lightweight Python FastAPI server into a production-ready cloud backend.
-* 📱 **PWA Support:** Convert the interface into a true Progressive Web App (PWA) using Vite plugins for offline capability.
-* 🥇 **Global Leaderboards:** Implement WebSocket connections for real-time peer-to-peer chat modules and competitive quizzes.
+- [ ] **Feature-Based Architecture Refactoring:** Restructure the `src/` directory using a feature-sliced / colocated approach (grouping page-specific subcomponents alongside their parent views) to improve maintainability and scalability.
+- [ ] **TypeScript Migration (`.tsx`):** Gradually migrate the codebase from JSX to strict TypeScript to enforce end-to-end type safety across clinical case JSON schemas, API responses, and component props.
+- [ ] **Full Staging Integration:** Migrate the lightweight Python FastAPI server into a production-ready cloud backend.
+- [ ] **PWA Support:** Convert the interface into a true Progressive Web App (PWA) using Vite plugins for offline capability.
+- [ ] **Global Leaderboards:** Implement WebSocket connections for real-time peer-to-peer chat modules and competitive quizzes.
 
 ---
 
