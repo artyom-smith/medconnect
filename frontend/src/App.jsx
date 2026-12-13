@@ -21,6 +21,9 @@ import Test from "./pages/Test.jsx";
 import Regulations from "./pages/Regulations.jsx";
 import LawsList from "./pages/LawsList.jsx";
 
+import CasesList from "./pages/CasesList.jsx";
+import Case from "./pages/Case.jsx";
+
 
 
 export default function MyApp() {
@@ -72,6 +75,8 @@ export default function MyApp() {
           <Route path="/self-control/:mdkId/:testId" element={<Test />} />
           <Route path="/regulations" element={<Regulations />} />
           <Route path="/regulations/:regId" element={<LawsList />} />
+          <Route path="/cases" element={<CasesList />} />
+          <Route path="/cases/:caseId" element={<Case />} />
         </Route>
       </Route>
     </Routes>
