@@ -146,7 +146,7 @@ export default function Algorithm() {
       <main className={`self-center flex flex-col gap-3 mt-[15px] w-[90%] h-[80%] lg:w-[85%] lg:h-[70%] py-[15px] lg:pt-[15px] px-[15px] rounded-[15px] ${caseBg}`}>
         <section className="flex gap-2">
           <img
-            src={currentCase.img}
+            src={`${import.meta.env.BASE_URL}${currentCase.img}`}
             alt={`картинка ${currentCase.id}`}
             className="w-[50px] h-[50px]"
           />

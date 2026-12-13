@@ -140,7 +140,7 @@ export default function CasesList() {
                     className="relative flex gap-2 p-[5px] w-full border-[1px] border-[#92A8B3] rounded-[20px] transition-all duration-300 hover:-translate-y-1 active:translate-y-0"
                   >
                     <img
-                      src={item.img}
+                      src={`${import.meta.env.BASE_URL}${item.img}`}
                       alt=""
                       className="w-[45px] h-[45px]"
                     />
