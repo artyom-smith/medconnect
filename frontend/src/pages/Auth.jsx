@@ -8,12 +8,13 @@ export default function Auth({ onLoginSuccess }) {
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
 
+  const API_URL = import.meta.env.VITE_API_URL || 'https://medconnect-ssde.onrender.com'
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
 
     try {
-      const response = await fetch('https://medconnect-ssde.onrender.com/login', {
+      const response = await fetch(`${API_URL}/login`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

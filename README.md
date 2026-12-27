@@ -1,4 +1,4 @@
-# 🏥 MedConnect
+﻿# 🏥 MedConnect
 
 **MedConnect** is an interactive, mobile-friendly educational web application designed for medical university and college students. It serves as a comprehensive digital portal to master essential nursing competencies, test medical knowledge under time constraints, and access vital regulatory documents.
 
@@ -40,27 +40,54 @@ The project follows a modern client-server architecture, splitting frontend user
 To spin up the project locally in development mode, follow these steps:
 
 ### Prerequisites
-Make sure you have **Node.js** and **Python 3.8+** installed on your system.
+Make sure you have **Node.js (v18+)** and **Python 3.8+** installed on your system.
 
-### 1. Frontend Setup
-Clone the repository and install dependencies:
+### 1. Clone the Repository
 ```bash
-git clone https://github.com
+git clone https://github.com/artyom-smith/medconnect.git
 cd medconnect
+```
+
+### 2. Frontend Setup (React + Vite)
+Navigate to the `frontend` directory and install dependencies:
+```bash
+cd frontend
 npm install
 ```
-Start the Vite local development server:
-```bash
-npm run dev
+
+*(Optional)* By default, the app connects to the staging API. To point the frontend to your local FastAPI server on port `3002`, create a `.env.local` file inside the `frontend/` directory:
+```env
+VITE_API_URL=http://localhost:3002
 ```
 
-### 2. Development Server Setup (Python FastAPI)
-Navigate to your backend/server directory and launch your service script or run directly via Uvicorn:
+### 3. Backend Setup (Python FastAPI)
+Navigate to the `backend` directory, create a virtual environment, and install the required packages:
 ```bash
-# Example if using standard Uvicorn launch:
-pip install fastapi uvicorn
-uvicorn main:app --reload
+cd ../backend
+python -m venv virt-env
+
+# Activate virtual environment (Windows):
+virt-env\Scripts\activate
+# Or on macOS/Linux:
+# source virt-env/bin/activate
+
+pip install -r requirements.txt
 ```
+
+### 4. Running the Servers
+
+* **Quick Launch (Windows):** Simply double-click `start-backend.bat` and `start-frontend.bat` in the root directory.
+* **Manual Launch (Terminal):**
+  * **Backend** (runs on `http://localhost:3002`):
+    ```bash
+    cd backend
+    uvicorn main:app --reload --port 3002
+    ```
+  * **Frontend** (runs on `http://localhost:3000/medconnect/`):
+    ```bash
+    cd frontend
+    npm run dev
+    ```
 
 ---
 
@@ -76,5 +103,5 @@ uvicorn main:app --reload
 
 ## 👥 Authors & Credits
 
-* **Front-end & Server-side Development:** [Artyom Kuznetsov](https://github.io)
+* **Front-end & Server-side Development:** [Artyom Kuznetsov](https://artyom-smith.github.io)
 * **UI/UX Design:** Polina Zhigalova
