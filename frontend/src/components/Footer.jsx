@@ -4,7 +4,7 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import stats from '../assets/img/stats.png'
 import contacts from '../assets/img/mail.png'
 import home from '../assets/img/home.png'
-import settings from '../assets/img/settings.png'
+import about from '../assets/img/about.png'
 import profile from '../assets/img/profile.png'
 
 export default function Footer() {
@@ -18,7 +18,7 @@ export default function Footer() {
     { id: 'stats', path: '/stats', icon: stats, label: 'Статистика' },
     { id: 'contacts', path: '/chat', icon: contacts, label: 'Контакты' },
     { id: 'home', path: '/home', icon: home, label: 'Главная' },
-    { id: 'settings', path: '/settings', icon: settings, label: 'Настройки' },
+    { id: 'about', path: '/about', icon: about, label: 'Информация' },
     { id: 'profile', path: '/profile', icon: profile, label: 'Профиль' },
   ];
 

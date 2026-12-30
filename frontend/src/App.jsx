@@ -68,7 +68,7 @@ export default function MyApp() {
         <Route element={<MainLayout />}>
           <Route path="/home" element={<Home />} />
           <Route path="/stats" element={<Stats />} />
-          <Route path="/settings" element={<About />} />
+          <Route path="/about" element={<About />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/arcade" element={<Lobby />} />
           <Route path="/modules" element={<Modules />} />
