@@ -41,7 +41,7 @@ export default function Profile() {
         </div>
       </header>
 
-      <main className="self-center flex flex-col md:flex-row md:flex-wrap md:gap-2 md:justify-between md:items-center md:w-[95%] pt-[15px] px-[20px]">
+      <main className="self-center flex flex-col md:flex-row md:flex-wrap md:gap-2 md:justify-between md:items-center md:w-[95%] pt-[15px] px-[20px] mb-10 overflow-auto">
         <button className="flex flex-col justify-center items-center w-[45%] py-[5px] px-[10px] rounded-[20px] bg-[#E2F3FD] font-roboto font-bold text-xs text-[#0D4764]">
           <img
             src={photo}
@@ -134,7 +134,7 @@ export default function Profile() {
           </p>
         </section>
 
-        <section className="relative z-10 flex flex-col items-center w-full gap-2 pt-[25px]">
+        <section className="flex flex-col items-center w-full gap-2 pt-[25px]">
           <button className="w-[80%] md:w-[45%] py-[5px] rounded-[15px] bg-[#CCE9FA] text-center font-roboto font-bold text-sm text-[#0D4764]">
             Выйти
           </button>
